@@ -4,11 +4,11 @@ A first-person military shooter for Android phones and the browser. You hold a j
 
 ## Play on Android
 
-1. Download `RANA.apk` from this repository's latest release (or build it yourself, see below).
+1. On your phone, open https://github.com/haroon218/shooting-arena/raw/main/apk/RANA.apk to download the app (or build it yourself, see below).
 2. On your phone, open the file. Android asks you to allow installs from your browser or file manager. Allow it once.
 3. Tap **Install**, then open **RANA**. The game runs in landscape, full screen, and works offline.
 
-The APK is a debug build signed with a development key, so Google Play Protect may warn that the app is from an unknown developer. That is expected for apps installed outside the Play Store.
+The APK is a debug build signed with a development key, so Google Play Protect may warn that the app is from an unknown developer. That is expected for apps installed outside the Play Store. If you later install a newer build and Android says it conflicts with the installed app, uninstall the old one first.
 
 ### Touch controls
 
