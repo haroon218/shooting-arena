@@ -1,0 +1,10 @@
+{
+  "appId": "com.rana.jungleops",
+  "appName": "RANA",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#0b100a",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  }
+}
